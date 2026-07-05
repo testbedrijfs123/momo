@@ -1,0 +1,75 @@
+{
+  "name": "FinancingApplication",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "kvk_number": {
+      "type": "string",
+      "description": "KVK number (Chamber of Commerce)"
+    },
+    "company_age": {
+      "type": "string",
+      "enum": [
+        "0-1",
+        "1-2",
+        "3-5",
+        "5-10",
+        "10+"
+      ],
+      "description": "Age of the company"
+    },
+    "vehicle_type": {
+      "type": "string",
+      "enum": [
+        "personen",
+        "bedrijfs",
+        "vrachtwagens"
+      ],
+      "description": "Type of vehicle to lease"
+    },
+    "monthly_budget": {
+      "type": "number"
+    },
+    "down_payment": {
+      "type": "number"
+    },
+    "duration": {
+      "type": "number",
+      "description": "Lease term in years"
+    },
+    "car_price": {
+      "type": "number"
+    },
+    "interest_rate": {
+      "type": "number"
+    },
+    "estimated_payment": {
+      "type": "number"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "new",
+        "reviewing",
+        "approved",
+        "declined"
+      ],
+      "default": "new"
+    }
+  },
+  "required": [
+    "full_name",
+    "email"
+  ]
+}
